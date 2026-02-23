@@ -1,0 +1,136 @@
+{
+  "_comment": "Known noncentrosymmetric (NCS) binary superconductor alloys and candidates",
+  "_source": "Literature survey: crystal structures lacking inversion symmetry",
+  "alloys": [
+    {
+      "formula": "NbRe",
+      "Z1": 41, "Z2": 75,
+      "structure": "alpha-Mn (chi phase)",
+      "space_group": "I-43m (No. 217)",
+      "ncs": true,
+      "Tc_K": 7.0,
+      "triplet_evidence": "Colangelo et al., PRL 135, 226002 (2025)",
+      "notes": "Inverse spin-valve geometry, NTNU experiment"
+    },
+    {
+      "formula": "Mo3Al2C",
+      "Z1": 42, "Z2": 13,
+      "structure": "beta-Mn",
+      "space_group": "P4132 (No. 213)",
+      "ncs": true,
+      "Tc_K": 9.2,
+      "triplet_evidence": null,
+      "notes": "Ternary but strong NCS, gap nodes observed"
+    },
+    {
+      "formula": "Li2Pt3B",
+      "Z1": 78, "Z2": 5,
+      "structure": "antiperovskite",
+      "space_group": "P4332 (No. 212)",
+      "ncs": true,
+      "Tc_K": 2.8,
+      "triplet_evidence": "Line nodes in penetration depth",
+      "notes": "Strong ASOC from Pt"
+    },
+    {
+      "formula": "BiPd",
+      "Z1": 83, "Z2": 46,
+      "structure": "monoclinic",
+      "space_group": "P21 (No. 4)",
+      "ncs": true,
+      "Tc_K": 3.8,
+      "triplet_evidence": "Zero-bias conductance peak",
+      "notes": "Topological surface states"
+    },
+    {
+      "formula": "PbTaSe2",
+      "Z1": 73, "Z2": 34,
+      "structure": "hexagonal",
+      "space_group": "P-6m2 (No. 187)",
+      "ncs": true,
+      "Tc_K": 3.7,
+      "triplet_evidence": "Topological nodal-line",
+      "notes": "Intercalated compound"
+    },
+    {
+      "formula": "TaRh2B2",
+      "Z1": 73, "Z2": 45,
+      "structure": "tetragonal",
+      "space_group": "P4/nmm variant",
+      "ncs": false,
+      "Tc_K": 5.5,
+      "triplet_evidence": null,
+      "notes": "Candidate for NCS variant under pressure"
+    },
+    {
+      "formula": "NbIr",
+      "Z1": 41, "Z2": 77,
+      "structure": "alpha-Mn (predicted)",
+      "space_group": "I-43m (No. 217, predicted)",
+      "ncs": true,
+      "Tc_K": null,
+      "triplet_evidence": null,
+      "notes": "UTC prediction: stronger SOC than NbRe (Ir Z=77 > Re Z=75)"
+    },
+    {
+      "formula": "TaRe",
+      "Z1": 73, "Z2": 75,
+      "structure": "alpha-Mn (predicted)",
+      "space_group": "I-43m (predicted)",
+      "ncs": true,
+      "Tc_K": null,
+      "triplet_evidence": null,
+      "notes": "UTC prediction: both heavy, strong SOC from both components"
+    },
+    {
+      "formula": "MoRe",
+      "Z1": 42, "Z2": 75,
+      "structure": "sigma/chi phase",
+      "space_group": "varies",
+      "ncs": true,
+      "Tc_K": 9.8,
+      "triplet_evidence": null,
+      "notes": "Used in superconducting nanowires, high Tc"
+    },
+    {
+      "formula": "VIr",
+      "Z1": 23, "Z2": 77,
+      "structure": "A15 (predicted)",
+      "space_group": "Pm-3n variant",
+      "ncs": false,
+      "Tc_K": null,
+      "triplet_evidence": null,
+      "notes": "UTC prediction: V lighter but interesting nuclear phase"
+    },
+    {
+      "formula": "TaPt",
+      "Z1": 73, "Z2": 78,
+      "structure": "orthorhombic",
+      "space_group": "Imm2 (No. 44)",
+      "ncs": true,
+      "Tc_K": 0.5,
+      "triplet_evidence": null,
+      "notes": "Known NCS superconductor, very low Tc"
+    },
+    {
+      "formula": "NbOs",
+      "Z1": 41, "Z2": 76,
+      "structure": "unknown",
+      "space_group": "unknown",
+      "ncs": null,
+      "Tc_K": null,
+      "triplet_evidence": null,
+      "notes": "UTC prediction: Os (Z=76) similar to Re, osmium alloys unexplored"
+    },
+    {
+      "formula": "ZrIr",
+      "Z1": 40, "Z2": 77,
+      "structure": "unknown",
+      "space_group": "unknown",
+      "ncs": null,
+      "Tc_K": null,
+      "triplet_evidence": null,
+      "notes": "UTC prediction: Zr near Nb, strong SOC from Ir"
+    }
+  ]
+}
