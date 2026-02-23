@@ -1,0 +1,26 @@
+{
+  "title": "ARC — Athanor Regia Crucible: Triplet superconductor screening from Cl(1,6) on T³",
+  "description": "Ranks binary alloy candidates for triplet Cooper pairing using the Clifford algebra Cl(1,6) with zero free parameters. Calibrated to NbRe (7K), validates MoRe and TaRe, predicts 6 novel candidates: WIr, TaIr, NbIr, VIr, ZrIr, NbOs.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Wayman, Justin",
+      "orcid": "0009-0006-7698-3033"
+    }
+  ],
+  "keywords": [
+    "superconductivity",
+    "triplet Cooper pairing",
+    "noncentrosymmetric",
+    "Clifford algebra",
+    "materials screening"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/SKr1PTKittY/ARC-superconductor",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
