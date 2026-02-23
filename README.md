@@ -41,7 +41,7 @@ Nuclear structure → Atomic SOC → ASOC bivector → Cooper pair mixing → Tc
 pip install numpy scipy
 
 # Clone and run
-git clone https://github.com/justinwayman/ARC-superconductor.git
+git clone https://github.com/SKr1PTKittY/ARC-superconductor.git
 cd ARC-superconductor
 python candidate_screen.py
 ```
